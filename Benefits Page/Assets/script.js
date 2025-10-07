@@ -1,0 +1,239 @@
+// Story Page JavaScript
+console.log('Benefits Page script.js loaded successfully!');
+
+// Burger Menu Functionality
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('DOM loaded, initializing burger menu...');
+    
+    const burgerMenu = document.getElementById('burger_menu');
+    const mobileNavMenu = document.getElementById('mobile_nav_menu');
+    const mobileNavOverlay = document.getElementById('mobile_nav_overlay');
+    const mobileNavClose = document.getElementById('mobile_nav_close');
+    const dropdownToggles = document.querySelectorAll('.mobile_dropdown_toggle');
+    
+    console.log('Burger menu elements found:', {
+        burgerMenu: !!burgerMenu,
+        mobileNavMenu: !!mobileNavMenu,
+        mobileNavOverlay: !!mobileNavOverlay,
+        mobileNavClose: !!mobileNavClose,
+        dropdownToggles: dropdownToggles.length
+    });
+    
+    // Toggle mobile menu
+    function toggleMobileMenu() {
+        burgerMenu.classList.toggle('active');
+        mobileNavMenu.classList.toggle('active');
+        mobileNavOverlay.classList.toggle('active');
+        
+        // Prevent body scroll when menu is open
+        if (mobileNavMenu.classList.contains('active')) {
+            document.body.style.overflow = 'hidden';
+        } else {
+            document.body.style.overflow = '';
+        }
+    }
+    
+    // Close mobile menu
+    function closeMobileMenu() {
+        burgerMenu.classList.remove('active');
+        mobileNavMenu.classList.remove('active');
+        mobileNavOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+        
+        // Close all dropdowns
+        dropdownToggles.forEach(toggle => {
+            toggle.classList.remove('active');
+            toggle.nextElementSibling.classList.remove('active');
+        });
+    }
+    
+    // Event listeners
+    if (burgerMenu) {
+        burgerMenu.addEventListener('click', toggleMobileMenu);
+    }
+    
+    if (mobileNavClose) {
+        mobileNavClose.addEventListener('click', closeMobileMenu);
+    }
+    
+    if (mobileNavOverlay) {
+        mobileNavOverlay.addEventListener('click', closeMobileMenu);
+    }
+    
+    // Handle dropdown toggles
+    dropdownToggles.forEach(toggle => {
+        toggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            const dropdown = this.nextElementSibling;
+            
+            // Close other dropdowns
+            dropdownToggles.forEach(otherToggle => {
+                if (otherToggle !== this) {
+                    otherToggle.classList.remove('active');
+                    otherToggle.nextElementSibling.classList.remove('active');
+                }
+            });
+            
+            // Toggle current dropdown
+            this.classList.toggle('active');
+            dropdown.classList.toggle('active');
+        });
+    });
+    
+    // Close menu when window is resized above 900px
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 900) {
+            closeMobileMenu();
+        }
+    });
+    
+    console.log('Story Page burger menu functionality initialized');
+});
+
+// ===== CART FUNCTIONALITY =====
+document.addEventListener('DOMContentLoaded', function() {
+    const cartButton = document.querySelector('.nav_icon.cart');
+    const cartOverlay = document.getElementById('cart_overlay');
+    const cartSidebar = document.getElementById('cart_sidebar');
+    const cartClose = document.getElementById('cart_close');
+    const continueShopping = document.querySelector('.continue_shopping_btn');
+    const howHearSelect = document.getElementById('how_hear');
+    const placeOrderBtn = document.querySelector('.place_order_btn');
+    
+    // Cart state
+    let cartItems = [];
+    let isCartOpen = false;
+    
+    // Open cart
+    function openCart() {
+        cartOverlay.classList.add('active');
+        cartSidebar.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        isCartOpen = true;
+        console.log('Cart opened');
+    }
+    
+    // Close cart
+    function closeCart() {
+        cartOverlay.classList.remove('active');
+        cartSidebar.classList.remove('active');
+        document.body.style.overflow = '';
+        isCartOpen = false;
+        console.log('Cart closed');
+    }
+    
+    // Update cart count
+    function updateCartCount() {
+        const cartCount = document.querySelector('.cart_count');
+        if (cartCount) {
+            const totalItems = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            cartCount.style.display = totalItems > 0 ? 'flex' : 'none';
+        }
+    }
+    
+    // Check if place order button should be enabled
+    function updatePlaceOrderButton() {
+        const hasItems = cartItems.length > 0;
+        const hasSelection = howHearSelect.value !== '';
+        placeOrderBtn.disabled = !hasItems || !hasSelection;
+    }
+    
+    // Add item to cart
+    function addToCart(item) {
+        const existingItem = cartItems.find(cartItem => cartItem.id === item.id);
+        
+        if (existingItem) {
+            existingItem.quantity += 1;
+        } else {
+            cartItems.push({
+                id: item.id,
+                name: item.name,
+                price: item.price,
+                image: item.image,
+                quantity: 1
+            });
+        }
+        
+        updateCartCount();
+        updateCartDisplay();
+        updatePlaceOrderButton();
+        console.log('Item added to cart:', item);
+    }
+    
+    // Update cart display
+    function updateCartDisplay() {
+        const emptyCart = document.getElementById('empty_cart');
+        const cartItemsContainer = document.getElementById('cart_items');
+        
+        if (cartItems.length === 0) {
+            emptyCart.style.display = 'flex';
+            cartItemsContainer.style.display = 'none';
+        } else {
+            emptyCart.style.display = 'none';
+            cartItemsContainer.style.display = 'block';
+            // Here you would populate the cart items
+            // For now, we'll just show the empty state
+        }
+    }
+    
+    // Event listeners
+    if (cartButton) {
+        cartButton.addEventListener('click', openCart);
+    }
+    
+    if (cartClose) {
+        cartClose.addEventListener('click', closeCart);
+    }
+    
+    if (cartOverlay) {
+        cartOverlay.addEventListener('click', closeCart);
+    }
+    
+    if (continueShopping) {
+        continueShopping.addEventListener('click', closeCart);
+    }
+    
+    if (howHearSelect) {
+        howHearSelect.addEventListener('change', updatePlaceOrderButton);
+    }
+    
+    // Add to cart buttons
+    document.addEventListener('click', function(e) {
+        if (e.target.classList.contains('add_to_cart_btn')) {
+            e.preventDefault();
+            
+            // Get product information from the product card
+            const productCard = e.target.closest('.product_card');
+            if (productCard) {
+                const productTitle = productCard.querySelector('.product_title')?.textContent || 'Product';
+                const productPrice = productCard.querySelector('.product_price')?.textContent || '$0.00';
+                const productImage = productCard.querySelector('.product_image img')?.src || '';
+                
+                const item = {
+                    id: productTitle.toLowerCase().replace(/\s+/g, '-'),
+                    name: productTitle,
+                    price: productPrice,
+                    image: productImage
+                };
+                
+                addToCart(item);
+                openCart();
+            }
+        }
+    });
+    
+    // Close cart with Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && isCartOpen) {
+            closeCart();
+        }
+    });
+    
+    // Initialize
+    updateCartCount();
+    updateCartDisplay();
+    updatePlaceOrderButton();
+    
+    console.log('Cart functionality initialized');
+});

@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamatcha Home</title>
+    <link rel="stylesheet" href="./Assets/styles.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-brands/css/uicons-brands.css'>
+    <link rel="icon" href="./Assets/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./Assets/apple-touch-icon.png">
+    <script src="./Assets/script.js" defer></script>
+</head>
+<body>
+    <div class="body_container">
+        <div class="body">
+            <div class="header_strip">
+                <div class="header_strip_middle">
+                    <p>Canada wide FREE shipping for orders $65+ 🇨🇦</p>
+                </div>
+                <div class="header_strip_right">
+                    <a href="https://www.instagram.com/mamatcha" target="_blank">
+                        <img src="./Assets/Images/instagram Icon.png" alt="Instagram" style="width: 20px; height: 20px;">
+                    </a>
+                    <a href="https://www.tiktok.com/@mamatchaclub" target="_blank">
+                        <img src="./Assets/Images/TikTok Icon.png" alt="TikTok" style="width: 20px; height: 20px;">
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero_section">
+                <div class="main_navbar">
+                    <div class="navbar_container">
+                        <div class="currency_selector">
+                            <select id="currency_select" name="currency">
+                                <option value="AFN">AFGHANISTAN (AFN ؋)</option>
+                                <option value="ALL">ALBANIA (ALL L)</option>
+                                <option value="DZD">ALGERIA (DZD د.ج)</option>
+                                <option value="USD">AMERICAN SAMOA (USD $)</option>
+                                <option value="EUR">ANDORRA (EUR €)</option>
+                                <option value="AOA">ANGOLA (AOA Kz)</option>
+                                <option value="XCD">ANGUILLA (XCD $)</option>
+                                <option value="XCD">ANTIGUA & BARBUDA (XCD $)</option>
+                                <option value="CAD">ARGENTINA (CAD $)</option>
+                                <option value="AMD">ARMENIA (AMD ֏)</option>
+                                <option value="AWG">ARUBA (AWG ƒ)</option>
+                                <option value="AUD">AUSTRALIA (AUD $)</option>
+                                <option value="EUR">AUSTRIA (EUR €)</option>
+                                <option value="AZN">AZERBAIJAN (AZN ₼)</option>
+                                <option value="BSD">BAHAMAS (BSD $)</option>
+                                <option value="BHD">BAHRAIN (BHD BD)</option>
+                                <option value="BDT">BANGLADESH (BDT ৳)</option>
+                                <option value="BBD">BARBADOS (BBD $)</option>
+                                <option value="BYN">BELARUS (BYN Br)</option>
+                                <option value="EUR">BELGIUM (EUR €)</option>
+                                <option value="BZD">BELIZE (BZD $)</option>
+                                <option value="XOF">BENIN (XOF CFA)</option>
+                                <option value="BMD">BERMUDA (BMD $)</option>
+                                <option value="BTN">BHUTAN (BTN Nu.)</option>
+                                <option value="BOB">BOLIVIA (BOB Bs.)</option>
+                                <option value="BAM">BOSNIA & HERZEGOVINA (BAM КM)</option>
+                                <option value="BWP">BOTSWANA (BWP P)</option>
+                                <option value="BRL">BRAZIL (BRL R$)</option>
+                                <option value="BND">BRUNEI DARUSSALAM (BND $)</option>
+                                <option value="BGN">BULGARIA (BGN лв.)</option>
+                                <option value="XOF">BURKINA FASO (XOF CFA)</option>
+                                <option value="BIF">BURUNDI (BIF Fr)</option>
+                                <option value="KHR">CAMBODIA (KHR ៛)</option>
+                                <option value="XAF">CAMEROON (XAF FCFA)</option>
+                                <option value="CAD" selected>CANADA (CAD $)</option>
+                                <option value="CVE">CAPE VERDE (CVE $)</option>
+                                <option value="KYD">CAYMAN ISLANDS (KYD $)</option>
+                                <option value="XAF">CENTRAL AFRICAN REPUBLIC (XAF FCFA)</option>
+                                <option value="XAF">CHAD (XAF FCFA)</option>
+                                <option value="CLP">CHILE (CLP $)</option>
+                                <option value="CNY">CHINA (CNY ¥)</option>
+                                <option value="COP">COLOMBIA (COP $)</option>
+                                <option value="KMF">COMOROS (KMF Fr)</option>
+                                <option value="XAF">CONGO (XAF FCFA)</option>
+                                <option value="CDF">CONGO, DEMOCRATIC REPUBLIC (CDF Fr)</option>
+                                <option value="NZD">COOK ISLANDS (NZD $)</option>
+                                <option value="CRC">COSTA RICA (CRC ₡)</option>
+                                <option value="XOF">CÔTE D'IVOIRE (XOF CFA)</option>
+                                <option value="HRK">CROATIA (HRK kn)</option>
+                                <option value="CUC">CUBA (CUC $)</option>
+                                <option value="ANG">CURAÇAO (ANG ƒ)</option>
+                                <option value="EUR">CYPRUS (EUR €)</option>
+                                <option value="CZK">CZECHIA (CZK Kč)</option>
+                                <option value="DKK">DENMARK (DKK kr.)</option>
+                                <option value="DJF">DJIBOUTI (DJF Fr)</option>
+                                <option value="XCD">DOMINICA (XCD $)</option>
+                                <option value="DOP">DOMINICAN REPUBLIC (DOP $)</option>
+                                <option value="USD">ECUADOR (USD $)</option>
+                                <option value="EGP">EGYPT (EGP £)</option>
+                                <option value="USD">EL SALVADOR (USD $)</option>
+                                <option value="XAF">EQUATORIAL GUINEA (XAF FCFA)</option>
+                                <option value="ERN">ERITREA (ERN Nfk)</option>
+                                <option value="EUR">ESTONIA (EUR €)</option>
+                                <option value="SZL">ESWATINI (SZL L)</option>
+                                <option value="ETB">ETHIOPIA (ETB Br)</option>
+                                <option value="FKP">FALKLAND ISLANDS (FKP £)</option>
+                                <option value="DKK">FAROE ISLANDS (DKK kr.)</option>
+                                <option value="FJD">FIJI (FJD $)</option>
+                                <option value="EUR">FINLAND (EUR €)</option>
+                                <option value="EUR">FRANCE (EUR €)</option>
+                                <option value="EUR">FRENCH GUIANA (EUR €)</option>
+                                <option value="XPF">FRENCH POLYNESIA (XPF ₣)</option>
+                                <option value="XAF">GABON (XAF FCFA)</option>
+                                <option value="GMD">GAMBIA (GMD D)</option>
+                                <option value="GEL">GEORGIA (GEL ₾)</option>
+                                <option value="EUR">GERMANY (EUR €)</option>
+                                <option value="GHS">GHANA (GHS ₵)</option>
+                                <option value="GIP">GIBRALTAR (GIP £)</option>
+                                <option value="EUR">GREECE (EUR €)</option>
+                                <option value="DKK">GREENLAND (DKK kr.)</option>
+                                <option value="XCD">GRENADA (XCD $)</option>
+                                <option value="EUR">GUADELOUPE (EUR €)</option>
+                                <option value="USD">GUAM (USD $)</option>
+                                <option value="GTQ">GUATEMALA (GTQ Q)</option>
+                                <option value="GBP">GUERNSEY (GBP £)</option>
+                                <option value="GNF">GUINEA (GNF Fr)</option>
+                                <option value="XOF">GUINEA-BISSAU (XOF CFA)</option>
+                                <option value="GYD">GUYANA (GYD $)</option>
+                                <option value="HTG">HAITI (HTG G)</option>
+                                <option value="HNL">HONDURAS (HNL L)</option>
+                                <option value="HKD">HONG KONG SAR (HKD $)</option>
+                                <option value="HUF">HUNGARY (HUF Ft)</option>
+                                <option value="ISK">ICELAND (ISK kr)</option>
+                                <option value="INR">INDIA (INR ₹)</option>
+                                <option value="IDR">INDONESIA (IDR Rp)</option>
+                                <option value="IRR">IRAN (IRR ﷼)</option>
+                                <option value="IQD">IRAQ (IQD ع.د)</option>
+                                <option value="EUR">IRELAND (EUR €)</option>
+                                <option value="GBP">ISLE OF MAN (GBP £)</option>
+                                <option value="ILS">ISRAEL (ILS ₪)</option>
+                                <option value="EUR">ITALY (EUR €)</option>
+                                <option value="JMD">JAMAICA (JMD $)</option>
+                                <option value="JPY">JAPAN (JPY ¥)</option>
+                                <option value="GBP">JERSEY (GBP £)</option>
+                                <option value="JOD">JORDAN (JOD د.ا)</option>
+                                <option value="KZT">KAZAKHSTAN (KZT ₸)</option>
+                                <option value="KES">KENYA (KES Sh)</option>
+                                <option value="AUD">KIRIBATI (AUD $)</option>
+                                <option value="XOF">MALI (XOF CFA)</option>
+                                <option value="EUR">MALTA (EUR €)</option>
+                                <option value="USD">MARSHALL ISLANDS (USD $)</option>
+                                <option value="EUR">MARTINIQUE (EUR €)</option>
+                                <option value="MRU">MAURITANIA (MRU UM)</option>
+                                <option value="MUR">MAURITIUS (MUR ₨)</option>
+                                <option value="EUR">MAYOTTE (EUR €)</option>
+                                <option value="MXN">MEXICO (MXN $)</option>
+                                <option value="USD">MICRONESIA (USD $)</option>
+                                <option value="MDL">MOLDOVA (MDL L)</option>
+                                <option value="EUR">MONACO (EUR €)</option>
+                                <option value="MNT">MONGOLIA (MNT ₮)</option>
+                                <option value="EUR">MONTENEGRO (EUR €)</option>
+                                <option value="XCD">MONTSERRAT (XCD $)</option>
+                                <option value="MAD">MOROCCO (MAD د.م.)</option>
+                                <option value="MZN">MOZAMBIQUE (MZN MT)</option>
+                                <option value="MMK">MYANMAR (BURMA) (MMK Ks)</option>
+                                <option value="NAD">NAMIBIA (NAD $)</option>
+                                <option value="AUD">NAURU (AUD $)</option>
+                                <option value="NPR">NEPAL (NPR ₨)</option>
+                                <option value="EUR">NETHERLANDS (EUR €)</option>
+                                <option value="XPF">NEW CALEDONIA (XPF ₣)</option>
+                                <option value="NZD">NEW ZEALAND (NZD $)</option>
+                                <option value="NIO">NICARAGUA (NIO C$)</option>
+                                <option value="XOF">NIGER (XOF CFA)</option>
+                                <option value="NGN">NIGERIA (NGN ₦)</option>
+                                <option value="NZD">NIUE (NZD $)</option>
+                                <option value="AUD">NORFOLK ISLAND (AUD $)</option>
+                                <option value="KPW">NORTH KOREA (KPW ₩)</option>
+                                <option value="MKD">NORTH MACEDONIA (MKD den)</option>
+                                <option value="USD">NORTHERN MARIANA ISLANDS (USD $)</option>
+                                <option value="NOK">NORWAY (NOK kr)</option>
+                                <option value="OMR">OMAN (OMR ر.ع.)</option>
+                                <option value="PKR">PAKISTAN (PKR ₨)</option>
+                                <option value="USD">PALAU (USD $)</option>
+                                <option value="ILS">PALESTINIAN TERRITORIES (ILS ₪)</option>
+                                <option value="PAB">PANAMA (PAB B/.)</option>
+                                <option value="PGK">PAPUA NEW GUINEA (PGK K)</option>
+                                <option value="PYG">PARAGUAY (PYG ₲)</option>
+                                <option value="PEN">PERU (PEN S/.)</option>
+                                <option value="PHP">PHILIPPINES (PHP ₱)</option>
+                                <option value="NZD">PITCAIRN ISLANDS (NZD $)</option>
+                                <option value="PLN">POLAND (PLN zł)</option>
+                                <option value="EUR">PORTUGAL (EUR €)</option>
+                                <option value="USD">PUERTO RICO (USD $)</option>
+                                <option value="QAR">QATAR (QAR ر.ق)</option>
+                                <option value="EUR">RÉUNION (EUR €)</option>
+                                <option value="RON">ROMANIA (RON lei)</option>
+                                <option value="RUB">RUSSIA (RUB ₽)</option>
+                                <option value="RWF">RWANDA (RWF Fr)</option>
+                                <option value="EUR">SAINT BARTHÉLEMY (EUR €)</option>
+                                <option value="SHP">SAINT HELENA (SHP £)</option>
+                                <option value="XCD">SAINT KITTS & NEVIS (XCD $)</option>
+                                <option value="XCD">SAINT LUCIA (XCD $)</option>
+                                <option value="EUR">SAINT MARTIN (EUR €)</option>
+                                <option value="EUR">SAINT PIERRE & MIQUELON (EUR €)</option>
+                                <option value="XCD">SAINT VINCENT & GRENADINES (XCD $)</option>
+                                <option value="WST">SAMOA (WST T)</option>
+                                <option value="EUR">SAN MARINO (EUR €)</option>
+                                <option value="STN">SAO TOME & PRINCIPE (STN Db)</option>
+                                <option value="SAR">SAUDI ARABIA (SAR ر.س)</option>
+                                <option value="XOF">SENEGAL (XOF CFA)</option>
+                                <option value="RSD">SERBIA (RSD дин.)</option>
+                                <option value="SCR">SEYCHELLES (SCR ₨)</option>
+                                <option value="SLE">SIERRA LEONE (SLE Le)</option>
+                                <option value="SGD">SINGAPORE (SGD $)</option>
+                                <option value="ANG">SINT MAARTEN (ANG ƒ)</option>
+                                <option value="EUR">SLOVAKIA (EUR €)</option>
+                                <option value="EUR">SLOVENIA (EUR €)</option>
+                                <option value="SBD">SOLOMON ISLANDS (SBD $)</option>
+                                <option value="SOS">SOMALIA (SOS Sh)</option>
+                                <option value="ZAR">SOUTH AFRICA (ZAR R)</option>
+                                <option value="GS">SOUTH GEORGIA & SOUTH SANDWICH ISLANDS (GS £)</option>
+                                <option value="KRW">SOUTH KOREA (KRW ₩)</option>
+                                <option value="SSP">SOUTH SUDAN (SSP £)</option>
+                                <option value="EUR">SPAIN (EUR €)</option>
+                                <option value="LKR">SRI LANKA (LKR Rs)</option>
+                                <option value="SDG">SUDAN (SDG ج.س.)</option>
+                                <option value="SRD">SURINAME (SRD $)</option>
+                                <option value="NOK">SVALBARD & JAN MAYEN (NOK kr)</option>
+                                <option value="SEK">SWEDEN (SEK kr)</option>
+                                <option value="CHF">SWITZERLAND (CHF Fr.)</option>
+                                <option value="SYP">SYRIA (SYP £)</option>
+                                <option value="TWD">TAIWAN (TWD $)</option>
+                                <option value="TJS">TAJIKISTAN (TJS ЅМ)</option>
+                                <option value="TZS">TANZANIA (TZS Sh)</option>
+                                <option value="THB">THAILAND (THB ฿)</option>
+                                <option value="XOF">TOGO (XOF CFA)</option>
+                                <option value="NZD">TOKELAU (NZD $)</option>
+                                <option value="TOP">TONGA (TOP T$)</option>
+                                <option value="TTD">TRINIDAD & TOBAGO (TTD $)</option>
+                                <option value="TND">TUNISIA (TND د.ت)</option>
+                                <option value="TRY">TURKEY (TRY ₺)</option>
+                                <option value="TMT">TURKMENISTAN (TMT m)</option>
+                                <option value="USD">TURKS & CAICOS ISLANDS (USD $)</option>
+                                <option value="AUD">TUVALU (AUD $)</option>
+                                <option value="UGX">UGANDA (UGX Sh)</option>
+                                <option value="UAH">UKRAINE (UAH ₴)</option>
+                                <option value="AED">UNITED ARAB EMIRATES (AED د.إ)</option>
+                                <option value="GBP">UNITED KINGDOM (GBP £)</option>
+                                <option value="USD">UNITED STATES (USD $)</option>
+                                <option value="UYU">URUGUAY (UYU $)</option>
+                                <option value="UZS">UZBEKISTAN (UZS so'm)</option>
+                                <option value="VUV">VANUATU (VUV Vt)</option>
+                                <option value="EUR">VATICAN CITY (EUR €)</option>
+                                <option value="VES">VENEZUELA (VES Bs.S.)</option>
+                                <option value="VND">VIETNAM (VND ₫)</option>
+                                <option value="USD">VIRGIN ISLANDS (U.S.) (USD $)</option>
+                                <option value="XPF">WALLIS & FUTUNA (XPF ₣)</option>
+                                <option value="MAD">WESTERN SAHARA (MAD د.م.)</option>
+                                <option value="YER">YEMEN (YER ﷼)</option>
+                                <option value="ZMW">ZAMBIA (ZMW ZK)</option>
+                                <option value="ZWL">ZIMBABWE (ZWL $)</option>
+                            </select>
+                        </div>
+                        <button class="burger_menu mobile_only" id="burger_menu" aria-label="Toggle navigation">
+                            <span class="burger_line"></span>
+                            <span class="burger_line"></span>
+                            <span class="burger_line"></span>
+                        </button>
+                        <div class="logo">
+                            <img src="./Assets/Images/Logo.webp" alt="Mamatcha">
+                        </div>
+                        <div class="nav_buttons">
+                            <button class="nav_icon"><img src="./Assets/Images/Search.svg" alt="Search"></button>
+                            <a href="./Login Page/index.html" class="nav_icon"><img src="./Assets/Images/Accounts.svg" alt="Account"></a>
+                            <button class="nav_icon cart"><img src="./Assets/Images/Cart.svg" alt="Cart"><span class="cart_count">0</span></button>
+                        </div>
+                    </div>
+                    <div class="main_navigation">
+                        <div class="nav_menu">
+                            <div class="nav_item dropdown">
+                                <a href="#All_Products" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 5px;">
+                                    <span>SHOP</span>
+                                    <svg class="dropdown_arrow" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                                        <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                                <!-- Dropdown Menu -->
+                                <div class="dropdown_menu">
+                                    <div class="dropdown_content">
+                                        <div class="dropdown_section">
+                                            <h4><a href="./index.html" style="text-decoration: none; color: inherit;">Shop All</a></h4>
+                                        </div>
+                                        <div class="dropdown_section has_submenu">
+                                            <h4>Matcha</h4>
+                                            <div class="submenu">
+                                                <div class="submenu_content">
+                                                    <a href="./index.html">Mamatcha Pure</a>
+                                                    <a href="./index.html">Mamatcha Ritual</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown_section has_submenu">
+                                            <h4>Matcha Set</h4>
+                                            <div class="submenu">
+                                                <div class="submenu_content">
+                                                    <a href="./index.html">Pure Set</a>
+                                                    <a href="./index.html">Ritual Set</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown_section has_submenu">
+                                            <h4>Accessories</h4>
+                                            <div class="submenu">
+                                                <div class="submenu_content">
+                                                    <a href="./index.html">Bamboo Whisk</a>
+                                                    <a href="./index.html">Bamboo Scoop</a>
+                                                    <a href="./index.html">Matcha Bowl</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown_section has_submenu">
+                                            <h4>Merch</h4>
+                                            <div class="submenu">
+                                                <div class="submenu_content">
+                                                    <a href="./index.html">Tote Bags</a>
+                                                    <a href="./index.html">Apparel</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="nav_item">
+                                <a href="./Story Page/index.html" style="text-decoration: none; color: inherit;"><span>OUR STORY</span></a>
+                            </div>
+                            <div class="nav_item">
+                                <a href="./Benefits Page/index.html" style="text-decoration: none; color: inherit;"><span>BENEFITS</span></a>
+                            </div>
+                            <div class="nav_item">
+                                <a href="./Gifting Page/index.html" style="text-decoration: none; color: inherit;"><span>CORPORATE GIFTING</span></a>
+                            </div>
+                            <div class="nav_item">
+                                <a href="./Learn Page/index.html" style="text-decoration: none; color: inherit;"><span>LEARN</span></a>
+                            </div>
+                            <div class="nav_item">
+                                <a href="./Recipies Page/index.html" style="text-decoration: none; color: inherit;"><span>RECIPES</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mobile Navigation -->
+                <div class="mobile_nav_overlay" id="mobile_nav_overlay"></div>
+                <div class="mobile_nav_menu" id="mobile_nav_menu">
+                    <div class="mobile_nav_header">
+                        <img src="./Assets/Images/Logo.webp" alt="Mamatcha Logo" class="mobile_logo">
+                        <button class="mobile_nav_close" id="mobile_nav_close">&times;</button>
+                    </div>
+                    <nav class="mobile_nav_items">
+                        <div class="mobile_nav_item">
+                            <a href="./index.html" class="mobile_nav_link">SHOP</a>
+                            <button class="mobile_dropdown_toggle">+</button>
+                            <div class="mobile_dropdown">
+                                <a href="./index.html" class="mobile_dropdown_link">Shop All</a>
+                                <div class="mobile_dropdown_section">
+                                    <span class="mobile_dropdown_title">Matcha</span>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Mamatcha Pure</a>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Mamatcha Ritual</a>
+                                </div>
+                                <div class="mobile_dropdown_section">
+                                    <span class="mobile_dropdown_title">Matcha Set</span>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Pure Set</a>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Ritual Set</a>
+                                </div>
+                                <div class="mobile_dropdown_section">
+                                    <span class="mobile_dropdown_title">Accessories</span>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Bamboo Whisk</a>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Bamboo Scoop</a>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Matcha Bowl</a>
+                                </div>
+                                <div class="mobile_dropdown_section">
+                                    <span class="mobile_dropdown_title">Merch</span>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Tote Bags</a>
+                                    <a href="./index.html" class="mobile_dropdown_sublink">Apparel</a>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="./Story Page/index.html" class="mobile_nav_item">OUR STORY</a>
+                        <a href="./Benefits Page/index.html" class="mobile_nav_item">BENEFITS</a>
+                        <a href="./Gifting Page/index.html" class="mobile_nav_item">CORPORATE GIFTING</a>
+                        <a href="./Learn Page/index.html" class="mobile_nav_item">LEARN</a>
+                        <a href="./Recipies Page/index.html" class="mobile_nav_item">RECIPES</a>
+                        <div class="mobile_currency_selector">
+                            <label for="mobile_currency_select">Currency:</label>
+                            <select id="mobile_currency_select" name="currency">
+                                <option value="AFN">AFGHANISTAN (AFN ؋)</option>
+                                <option value="ALL">ALBANIA (ALL L)</option>
+                                <option value="DZD">ALGERIA (DZD د.ج)</option>
+                                <option value="USD">AMERICAN SAMOA (USD $)</option>
+                                <option value="EUR">ANDORRA (EUR €)</option>
+                                <option value="AOA">ANGOLA (AOA Kz)</option>
+                                <option value="XCD">ANGUILLA (XCD $)</option>
+                                <option value="XCD">ANTIGUA & BARBUDA (XCD $)</option>
+                                <option value="CAD">ARGENTINA (CAD $)</option>
+                                <option value="AMD">ARMENIA (AMD ֏)</option>
+                                <option value="AWG">ARUBA (AWG ƒ)</option>
+                                <option value="AUD">AUSTRALIA (AUD $)</option>
+                                <option value="EUR">AUSTRIA (EUR €)</option>
+                                <option value="AZN">AZERBAIJAN (AZN ₼)</option>
+                                <option value="BSD">BAHAMAS (BSD $)</option>
+                                <option value="BHD">BAHRAIN (BHD BD)</option>
+                                <option value="BDT">BANGLADESH (BDT ৳)</option>
+                                <option value="BBD">BARBADOS (BBD $)</option>
+                                <option value="BYN">BELARUS (BYN Br)</option>
+                                <option value="EUR">BELGIUM (EUR €)</option>
+                                <option value="BZD">BELIZE (BZD $)</option>
+                                <option value="XOF">BENIN (XOF CFA)</option>
+                                <option value="BMD">BERMUDA (BMD $)</option>
+                                <option value="BTN">BHUTAN (BTN Nu.)</option>
+                                <option value="BOB">BOLIVIA (BOB Bs.)</option>
+                                <option value="BAM">BOSNIA & HERZEGOVINA (BAM КM)</option>
+                                <option value="BWP">BOTSWANA (BWP P)</option>
+                                <option value="BRL">BRAZIL (BRL R$)</option>
+                                <option value="BND">BRUNEI DARUSSALAM (BND $)</option>
+                                <option value="BGN">BULGARIA (BGN лв.)</option>
+                                <option value="XOF">BURKINA FASO (XOF CFA)</option>
+                                <option value="BIF">BURUNDI (BIF Fr)</option>
+                                <option value="KHR">CAMBODIA (KHR ៛)</option>
+                                <option value="XAF">CAMEROON (XAF FCFA)</option>
+                                <option value="CAD" selected>CANADA (CAD $)</option>
+                                <option value="CVE">CAPE VERDE (CVE $)</option>
+                                <option value="KYD">CAYMAN ISLANDS (KYD $)</option>
+                                <option value="XAF">CENTRAL AFRICAN REPUBLIC (XAF FCFA)</option>
+                                <option value="XAF">CHAD (XAF FCFA)</option>
+                                <option value="CLP">CHILE (CLP $)</option>
+                                <option value="CNY">CHINA (CNY ¥)</option>
+                                <option value="COP">COLOMBIA (COP $)</option>
+                                <option value="KMF">COMOROS (KMF Fr)</option>
+                                <option value="XAF">CONGO (XAF FCFA)</option>
+                                <option value="CDF">CONGO, DEMOCRATIC REPUBLIC (CDF Fr)</option>
+                                <option value="NZD">COOK ISLANDS (NZD $)</option>
+                                <option value="CRC">COSTA RICA (CRC ₡)</option>
+                                <option value="XOF">CÔTE D'IVOIRE (XOF CFA)</option>
+                                <option value="HRK">CROATIA (HRK kn)</option>
+                                <option value="CUC">CUBA (CUC $)</option>
+                                <option value="ANG">CURAÇAO (ANG ƒ)</option>
+                                <option value="EUR">CYPRUS (EUR €)</option>
+                                <option value="CZK">CZECHIA (CZK Kč)</option>
+                                <option value="DKK">DENMARK (DKK kr.)</option>
+                                <option value="DJF">DJIBOUTI (DJF Fr)</option>
+                                <option value="XCD">DOMINICA (XCD $)</option>
+                                <option value="DOP">DOMINICAN REPUBLIC (DOP $)</option>
+                                <option value="USD">ECUADOR (USD $)</option>
+                                <option value="EGP">EGYPT (EGP £)</option>
+                                <option value="USD">EL SALVADOR (USD $)</option>
+                                <option value="XAF">EQUATORIAL GUINEA (XAF FCFA)</option>
+                                <option value="ERN">ERITREA (ERN Nfk)</option>
+                                <option value="EUR">ESTONIA (EUR €)</option>
+                                <option value="SZL">ESWATINI (SZL L)</option>
+                                <option value="ETB">ETHIOPIA (ETB Br)</option>
+                                <option value="FKP">FALKLAND ISLANDS (FKP £)</option>
+                                <option value="DKK">FAROE ISLANDS (DKK kr.)</option>
+                                <option value="FJD">FIJI (FJD $)</option>
+                                <option value="EUR">FINLAND (EUR €)</option>
+                                <option value="EUR">FRANCE (EUR €)</option>
+                                <option value="EUR">FRENCH GUIANA (EUR €)</option>
+                                <option value="XPF">FRENCH POLYNESIA (XPF ₣)</option>
+                                <option value="XAF">GABON (XAF FCFA)</option>
+                                <option value="GMD">GAMBIA (GMD D)</option>
+                                <option value="GEL">GEORGIA (GEL ₾)</option>
+                                <option value="EUR">GERMANY (EUR €)</option>
+                                <option value="GHS">GHANA (GHS ₵)</option>
+                                <option value="GIP">GIBRALTAR (GIP £)</option>
+                                <option value="EUR">GREECE (EUR €)</option>
+                                <option value="DKK">GREENLAND (DKK kr.)</option>
+                                <option value="XCD">GRENADA (XCD $)</option>
+                                <option value="EUR">GUADELOUPE (EUR €)</option>
+                                <option value="USD">GUAM (USD $)</option>
+                                <option value="GTQ">GUATEMALA (GTQ Q)</option>
+                                <option value="GBP">GUERNSEY (GBP £)</option>
+                                <option value="GNF">GUINEA (GNF Fr)</option>
+                                <option value="XOF">GUINEA-BISSAU (XOF CFA)</option>
+                                <option value="GYD">GUYANA (GYD $)</option>
+                                <option value="HTG">HAITI (HTG G)</option>
+                                <option value="HNL">HONDURAS (HNL L)</option>
+                                <option value="HKD">HONG KONG SAR (HKD $)</option>
+                                <option value="HUF">HUNGARY (HUF Ft)</option>
+                                <option value="ISK">ICELAND (ISK kr)</option>
+                                <option value="INR">INDIA (INR ₹)</option>
+                                <option value="IDR">INDONESIA (IDR Rp)</option>
+                                <option value="IRR">IRAN (IRR ﷼)</option>
+                                <option value="IQD">IRAQ (IQD ع.د)</option>
+                                <option value="EUR">IRELAND (EUR €)</option>
+                                <option value="GBP">ISLE OF MAN (GBP £)</option>
+                                <option value="ILS">ISRAEL (ILS ₪)</option>
+                                <option value="EUR">ITALY (EUR €)</option>
+                                <option value="JMD">JAMAICA (JMD $)</option>
+                                <option value="JPY">JAPAN (JPY ¥)</option>
+                                <option value="GBP">JERSEY (GBP £)</option>
+                                <option value="JOD">JORDAN (JOD د.ا)</option>
+                                <option value="KZT">KAZAKHSTAN (KZT ₸)</option>
+                                <option value="KES">KENYA (KES Sh)</option>
+                                <option value="AUD">KIRIBATI (AUD $)</option>
+                                <option value="XOF">MALI (XOF CFA)</option>
+                                <option value="EUR">MALTA (EUR €)</option>
+                                <option value="USD">MARSHALL ISLANDS (USD $)</option>
+                                <option value="EUR">MARTINIQUE (EUR €)</option>
+                                <option value="MRU">MAURITANIA (MRU UM)</option>
+                                <option value="MUR">MAURITIUS (MUR ₨)</option>
+                                <option value="EUR">MAYOTTE (EUR €)</option>
+                                <option value="MXN">MEXICO (MXN $)</option>
+                                <option value="USD">MICRONESIA (USD $)</option>
+                                <option value="MDL">MOLDOVA (MDL L)</option>
+                                <option value="EUR">MONACO (EUR €)</option>
+                                <option value="MNT">MONGOLIA (MNT ₮)</option>
+                                <option value="EUR">MONTENEGRO (EUR €)</option>
+                                <option value="XCD">MONTSERRAT (XCD $)</option>
+                                <option value="MAD">MOROCCO (MAD د.م.)</option>
+                                <option value="MZN">MOZAMBIQUE (MZN MT)</option>
+                                <option value="MMK">MYANMAR (BURMA) (MMK Ks)</option>
+                                <option value="NAD">NAMIBIA (NAD $)</option>
+                                <option value="AUD">NAURU (AUD $)</option>
+                                <option value="NPR">NEPAL (NPR ₨)</option>
+                                <option value="EUR">NETHERLANDS (EUR €)</option>
+                                <option value="XPF">NEW CALEDONIA (XPF ₣)</option>
+                                <option value="NZD">NEW ZEALAND (NZD $)</option>
+                                <option value="NIO">NICARAGUA (NIO C$)</option>
+                                <option value="XOF">NIGER (XOF CFA)</option>
+                                <option value="NGN">NIGERIA (NGN ₦)</option>
+                                <option value="NZD">NIUE (NZD $)</option>
+                                <option value="AUD">NORFOLK ISLAND (AUD $)</option>
+                                <option value="KPW">NORTH KOREA (KPW ₩)</option>
+                                <option value="MKD">NORTH MACEDONIA (MKD den)</option>
+                                <option value="USD">NORTHERN MARIANA ISLANDS (USD $)</option>
+                                <option value="NOK">NORWAY (NOK kr)</option>
+                                <option value="OMR">OMAN (OMR ر.ع.)</option>
+                                <option value="PKR">PAKISTAN (PKR ₨)</option>
+                                <option value="USD">PALAU (USD $)</option>
+                                <option value="ILS">PALESTINIAN TERRITORIES (ILS ₪)</option>
+                                <option value="PAB">PANAMA (PAB B/.)</option>
+                                <option value="PGK">PAPUA NEW GUINEA (PGK K)</option>
+                                <option value="PYG">PARAGUAY (PYG ₲)</option>
+                                <option value="PEN">PERU (PEN S/.)</option>
+                                <option value="PHP">PHILIPPINES (PHP ₱)</option>
+                                <option value="NZD">PITCAIRN ISLANDS (NZD $)</option>
+                                <option value="PLN">POLAND (PLN zł)</option>
+                                <option value="EUR">PORTUGAL (EUR €)</option>
+                                <option value="USD">PUERTO RICO (USD $)</option>
+                                <option value="QAR">QATAR (QAR ر.ق)</option>
+                                <option value="EUR">RÉUNION (EUR €)</option>
+                                <option value="RON">ROMANIA (RON lei)</option>
+                                <option value="RUB">RUSSIA (RUB ₽)</option>
+                                <option value="RWF">RWANDA (RWF Fr)</option>
+                                <option value="EUR">SAINT BARTHÉLEMY (EUR €)</option>
+                                <option value="SHP">SAINT HELENA (SHP £)</option>
+                                <option value="XCD">SAINT KITTS & NEVIS (XCD $)</option>
+                                <option value="XCD">SAINT LUCIA (XCD $)</option>
+                                <option value="EUR">SAINT MARTIN (EUR €)</option>
+                                <option value="EUR">SAINT PIERRE & MIQUELON (EUR €)</option>
+                                <option value="XCD">SAINT VINCENT & GRENADINES (XCD $)</option>
+                                <option value="WST">SAMOA (WST T)</option>
+                                <option value="EUR">SAN MARINO (EUR €)</option>
+                                <option value="STN">SAO TOME & PRINCIPE (STN Db)</option>
+                                <option value="SAR">SAUDI ARABIA (SAR ر.س)</option>
+                                <option value="XOF">SENEGAL (XOF CFA)</option>
+                                <option value="RSD">SERBIA (RSD дин.)</option>
+                                <option value="SCR">SEYCHELLES (SCR ₨)</option>
+                                <option value="SLE">SIERRA LEONE (SLE Le)</option>
+                                <option value="SGD">SINGAPORE (SGD $)</option>
+                                <option value="ANG">SINT MAARTEN (ANG ƒ)</option>
+                                <option value="EUR">SLOVAKIA (EUR €)</option>
+                                <option value="EUR">SLOVENIA (EUR €)</option>
+                                <option value="SBD">SOLOMON ISLANDS (SBD $)</option>
+                                <option value="SOS">SOMALIA (SOS Sh)</option>
+                                <option value="ZAR">SOUTH AFRICA (ZAR R)</option>
+                                <option value="GS">SOUTH GEORGIA & SOUTH SANDWICH ISLANDS (GS £)</option>
+                                <option value="KRW">SOUTH KOREA (KRW ₩)</option>
+                                <option value="SSP">SOUTH SUDAN (SSP £)</option>
+                                <option value="EUR">SPAIN (EUR €)</option>
+                                <option value="LKR">SRI LANKA (LKR Rs)</option>
+                                <option value="SDG">SUDAN (SDG ج.س.)</option>
+                                <option value="SRD">SURINAME (SRD $)</option>
+                                <option value="NOK">SVALBARD & JAN MAYEN (NOK kr)</option>
+                                <option value="SEK">SWEDEN (SEK kr)</option>
+                                <option value="CHF">SWITZERLAND (CHF Fr.)</option>
+                                <option value="SYP">SYRIA (SYP £)</option>
+                                <option value="TWD">TAIWAN (TWD $)</option>
+                                <option value="TJS">TAJIKISTAN (TJS ЅМ)</option>
+                                <option value="TZS">TANZANIA (TZS Sh)</option>
+                                <option value="THB">THAILAND (THB ฿)</option>
+                                <option value="XOF">TOGO (XOF CFA)</option>
+                                <option value="NZD">TOKELAU (NZD $)</option>
+                                <option value="TOP">TONGA (TOP T$)</option>
+                                <option value="TTD">TRINIDAD & TOBAGO (TTD $)</option>
+                                <option value="TND">TUNISIA (TND د.ت)</option>
+                                <option value="TRY">TURKEY (TRY ₺)</option>
+                                <option value="TMT">TURKMENISTAN (TMT m)</option>
+                                <option value="USD">TURKS & CAICOS ISLANDS (USD $)</option>
+                                <option value="AUD">TUVALU (AUD $)</option>
+                                <option value="UGX">UGANDA (UGX Sh)</option>
+                                <option value="UAH">UKRAINE (UAH ₴)</option>
+                                <option value="AED">UNITED ARAB EMIRATES (AED د.إ)</option>
+                                <option value="GBP">UNITED KINGDOM (GBP £)</option>
+                                <option value="USD">UNITED STATES (USD $)</option>
+                                <option value="UYU">URUGUAY (UYU $)</option>
+                                <option value="UZS">UZBEKISTAN (UZS so'm)</option>
+                                <option value="VUV">VANUATU (VUV Vt)</option>
+                                <option value="EUR">VATICAN CITY (EUR €)</option>
+                                <option value="VES">VENEZUELA (VES Bs.S.)</option>
+                                <option value="VND">VIETNAM (VND ₫)</option>
+                                <option value="USD">VIRGIN ISLANDS (U.S.) (USD $)</option>
+                                <option value="XPF">WALLIS & FUTUNA (XPF ₣)</option>
+                                <option value="MAD">WESTERN SAHARA (MAD د.م.)</option>
+                                <option value="YER">YEMEN (YER ﷼)</option>
+                                <option value="ZMW">ZAMBIA (ZMW ZK)</option>
+                                <option value="ZWL">ZIMBABWE (ZWL $)</option>
+                            </select>
+                        </div>
+                    </nav>
+                </div>
+                
+                <!-- Cart Sidebar -->
+                <div class="cart_overlay" id="cart_overlay"></div>
+                <div class="cart_sidebar" id="cart_sidebar">
+                    <div class="cart_header">
+                        <div class="cart_title_section">
+                            <h2>Your Cart</h2>
+                            <button class="cart_close" id="cart_close">&times;</button>
+                        </div>
+                        <div class="shipping_banner">
+                            <p>Spend $50.00 more and get free shipping!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cart_content">
+                        <div class="empty_cart" id="empty_cart">
+                            <p>Your basket is empty</p>
+                        </div>
+                        
+                        <div class="cart_items" id="cart_items" style="display: none;">
+                            <!-- Cart items will be populated here -->
+                        </div>
+                    </div>
+                    
+                    <div class="cart_footer">
+                        <div class="survey_section">
+                            <label for="how_hear">How did you hear about us?*</label>
+                            <select id="how_hear" required>
+                                <option value="">Please make a selection</option>
+                                <option value="social_media">Social Media</option>
+                                <option value="friend">Friend/Family</option>
+                                <option value="search">Search Engine</option>
+                                <option value="advertisement">Advertisement</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="cart_actions">
+                            <button class="place_order_btn" disabled>PLACE YOUR ORDER</button>
+                            <button class="continue_shopping_btn">CONTINUE SHOPPING</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="main_content">
+                    <div class="main_content_container">
+                        <div class="hero_text_section">
+                            <p class="subtitle">Ceremonial organic matcha from the mountains of Japan</p>
+                            <h1 class="main_title">Matcha That Supports You.</h1>
+                            <p class="description">Feel steady energy, improved focus, and calm clarity - without the crash.</p>
+                            <a href="./index.html"><button class="shop_now_button">SHOP NOW</button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="All_Products" id="All_Products">
+                <div class="product_grid">
+                    <div class="product_card">
+                        <div class="product_image">
+                            <img src="./Assets/Images/Mamatcha_Pure_-_Organic_Ceremonial_Matcha_-_Spring_Harvest_v.1_2100x.jpg.jpeg" alt="Mamatcha Pure">
+                        </div>
+                        <h3 class="product_title">Mamatcha Pure (Organic First Spring Harvest)</h3>
+                        <p class="product_price">$45.00</p>
+                        <button class="add_to_cart_btn">ADD TO CART</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <img src="./Assets/Images/Mamatcha_Pure_-_Organic_Ceremonial_Matcha_-_Spring_Harvest_v.1_2100x.jpg.jpeg" alt="Mamatcha Ritual">
+                        </div>
+                        <h3 class="product_title">Mamatcha Ritual (Organic Early Summer Harvest)</h3>
+                        <p class="product_price">$35.00</p>
+                        <button class="add_to_cart_btn">ADD TO CART</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <div class="sale_badge">Sale</div>
+                            <img src="./Assets/Images/Mamatcha_Pure_-_Organic_Ceremonial_Matcha_-_Spring_Harvest_v.15_2100x.jpg.jpeg" alt="Mamatcha Set">
+                        </div>
+                        <h3 class="product_title">Mamatcha Set (Pure)</h3>
+                        <div class="product_pricing">
+                            <span class="sale_price">from $68.00</span>
+                            <span class="original_price">$165.00</span>
+                        </div>
+                        <button class="view_options_btn">VIEW OPTIONS</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <img src="./Assets/Images/Mamatcha_Pure_-_Organic_Ceremonial_Matcha_-_Spring_Harvest_v.15_2100x.jpg.jpeg" alt="Mamatcha Pure">
+                        </div>
+                        <h3 class="product_title">Mamatcha Set (Ritual)</h3>
+                        <div class="product_pricing">
+                            <span class="sale_price">from $56.00</span>
+                            <span class="original_price">$115.00</span>
+                        </div>
+                        <button class="view_options_btn">VIEW OPTIONS</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <img src="./Assets/Images/MamatchaWhisk1_2100x.jpg.jpeg" alt="Mamatcha Ritual">
+                        </div>
+                        <h3 class="product_title">Bamboo Whisk</h3>
+                        <p class="product_price">$21.00</p>
+                        <button class="add_to_cart_btn">ADD TO CART</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <div class="sale_badge">Sale</div>
+                            <img src="./Assets/Images/MamatchaScoop1_2100x.jpg.jpeg" alt="Mamatcha Set">
+                        </div>
+                        <h3 class="product_title">Bamboo Scoop</h3>
+                        <p class="product_price">$9.00</p>
+                        <button class="add_to_cart_btn">ADD TO CART</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <img src="./Assets/Images/MamatchaLargeToteBagsStriped2_2100x.png" alt="Mamatcha Pure">
+                        </div>
+                        <h3 class="product_title">Large Striped Tote-Bag</h3>
+                        <p class="product_price">$36.00</p>
+                        <button class="view_options_btn">VIEW OPTIONS</button>
+                    </div>
+                    
+                    <div class="product_card">
+                        <div class="product_image">
+                            <img src="./Assets/Images/MamatchaSmallToteBags_2100x.png" alt="Mamatcha Ritual">
+                        </div>
+                        <h3 class="product_title">Small Tote-Bag</h3>
+                        <p class="product_price">$35.00</p>
+                        <button class="view_options_btn">VIEW OPTIONS</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features_section">
+                <div class="features_container">
+                    <div class="feature_item">
+                        <div class="feature_icon">
+                            <img src="./Assets/Images/Benefits_1_2100x.svg" alt="Feature 1">
+                        </div>
+                    </div>
+
+                    <div class="feature_item">
+                        <div class="feature_icon">
+                            <img src="./Assets/Images/Benefits_2_2100x.svg" alt="Feature 2">
+                        </div>
+                    </div>
+
+                    <div class="feature_item">
+                        <div class="feature_icon">
+                            <img src="./Assets/Images/Benefits_3_2100x.svg" alt="Feature 3">
+                        </div>
+                    </div>
+
+                    <div class="feature_item">
+                        <div class="feature_icon">
+                            <img src="./Assets/Images/Benefits_4_2100x.svg" alt="Feature 4">
+                        </div>
+                    </div>
+
+                    <div class="feature_item">
+                        <div class="feature_icon">
+                            <img src="./Assets/Images/Benefits_5_2100x.svg" alt="Feature 5">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="curved_backgrounds">
+                <div class="first_contain">
+                    <div class="first_contain_inner">
+                        <div class="first_contain_text">
+                            <h1 class="first_title">Mamatcha Set</h1>
+                            <p class="first_subtitle">Perfect Harmony of Tradition & Quality</p>
+                            <p class="bolded_text">Get Your Complete Set and Save!</p>
+                            <a href="./index.html"><button class="curved_cta_btn">SHOP NOW + SAVE 12%</button></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="second_contain">
+                    <div class="second_contain_inner">
+                        <div class="second_left">
+                            <img src="./Assets/Images/ddAsset_1-8_1.png" alt="Meditating Matcha Mascot">
+                        </div>
+                        <div class="second_right">
+                            <h2 class="second_heading">
+                                <span class="accent_pink">Finest.</span>
+                                <span class="accent_green">Organic.</span>
+                            </h2>
+                            <h2 class="second_heading light">Ceremonial Grade.</h2>
+
+                            <p class="second_paragraph">
+                                Our Matcha is crafted from our highest quality spring harvest organic tea leaves. It's certified organic blend is rich in minerals and antioxidants, and it's free from any astringency and bitterness.
+                            </p>
+                            <p class="second_paragraph">
+                                Your go–to for morning health boosts, afternoon revitalizers, pre–workout energizers, and enhancing focus during work or study sessions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="third_contain">
+                    <div class="third_contain_inner">
+                        <img class="third_mountain" src="./Assets/Images/Japan_WaterColor_1.png" alt="Japan Watercolor Mountain">
+                        <h2 class="third_title">From the mountains of Japan</h2>
+                        <p class="third_subtitle">Indulge in the highest quality matcha!</p>
+                        <a href="./index.html"><button class="third_cta_btn">SHOP NOW</button></a>
+                    </div>
+                </div>
+                <div class="final_contain">
+                    <div class="community_badge">
+                        <img src="Assets/Images/Badge_111.png" alt="Mamatcha Community">
+                        <div class="rotating_text">
+                            <span style="--i:0">I</span>
+                            <span style="--i:1"> </span>
+                            <span style="--i:2">L</span>
+                            <span style="--i:3">O</span>
+                            <span style="--i:4">V</span>
+                            <span style="--i:5">E</span>
+                            <span style="--i:6"> </span>
+                            <span style="--i:7">M</span>
+                            <span style="--i:8">A</span>
+                            <span style="--i:9">M</span>
+                            <span style="--i:10">A</span>
+                            <span style="--i:11">T</span>
+                            <span style="--i:12">C</span>
+                            <span style="--i:13">H</span>
+                            <span style="--i:14">A</span>
+                            <span style="--i:15"> </span>
+                            <span style="--i:16">•</span>
+                            <span style="--i:17"> </span>
+                            <span style="--i:18">I</span>
+                            <span style="--i:19"> </span>
+                            <span style="--i:20">L</span>
+                            <span style="--i:21">O</span>
+                            <span style="--i:22">V</span>
+                            <span style="--i:23">E</span>
+                            <span style="--i:24"> </span>
+                            <span style="--i:25">M</span>
+                            <span style="--i:26">A</span>
+                            <span style="--i:27">M</span>
+                            <span style="--i:28">A</span>
+                            <span style="--i:29">T</span>
+                            <span style="--i:30">C</span>
+                            <span style="--i:31">H</span>
+                            <span style="--i:32">A</span>
+                        </div>
+                    </div>
+                    <div class="final_contain_inner">
+                        <div class="community_content">
+                            <h2 class="community_title">Be part of a community that celebrates wellness and the art of matcha.</h2>
+                            <p class="community_subtitle">Get insider access to new product launches, health tips, and invitations to special events.</p>
+                            <p class="newsletter_text">Subscribe to Our Newsletter</p>
+                            
+                            <div class="newsletter_signup">
+                                <input type="email" placeholder="your@email.com" class="email_input">
+                                <button class="subscribe_btn">SUBSCRIBE</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="customer_reviews">
+                <div class="reviews_container">
+                    <h2 class="reviews_title">What Our Customers Say!</h2>
+                    
+                    <div class="reviews_wrapper">
+                        <div class="reviews_grid_container">
+                            <div class="reviews_grid">
+                                <!-- Review Card 1 -->
+                                <div class="review_card">
+                                <div class="reviewer_info">
+                                    <div class="reviewer_avatar">
+                                        <span class="avatar_initial">F</span>
+                                    </div>
+                                    <div class="reviewer_details">
+                                        <h4 class="reviewer_name">Feriel Abdellioua</h4>
+                                        <span class="review_time">a year ago</span>
+                                    </div>
+                                    <div class="platform_badge">
+                                        <img src="Assets/Images/google-icon.svg" alt="Google">
+                                    </div>
+                                </div>
+                                <div class="star_rating">
+                                    <div class="stars">★★★★★</div>
+                                    <span class="verified">✓</span>
+                                </div>
+                                <p class="review_text">I must say, It's the best matcha I've ever tasted! And now with the set, I enjoy making my own matcha at home!</p>
+                            </div>
+
+                            <!-- Review Card 2 -->
+                            <div class="review_card">
+                                <div class="reviewer_info">
+                                    <div class="reviewer_avatar">
+                                        <span class="avatar_initial">T</span>
+                                    </div>
+                                    <div class="reviewer_details">
+                                        <h4 class="reviewer_name">Tarek Kanaan</h4>
+                                        <span class="review_time">a year ago</span>
+                                    </div>
+                                    <div class="platform_badge">
+                                        <img src="Assets/Images/google-icon.svg" alt="Google">
+                                    </div>
+                                </div>
+                                <div class="star_rating">
+                                    <div class="stars">★★★★★</div>
+                                    <span class="verified">✓</span>
+                                </div>
+                                <p class="review_text">Great product! Amazing matcha that will take you to Japan :)</p>
+                            </div>
+
+                            <!-- Review Card 3 (Hidden initially) -->
+                            <div class="review_card">
+                                <div class="reviewer_info">
+                                    <div class="reviewer_avatar">
+                                        <span class="avatar_initial">M</span>
+                                    </div>
+                                    <div class="reviewer_details">
+                                        <h4 class="reviewer_name">Maya Chen</h4>
+                                        <span class="review_time">8 months ago</span>
+                                    </div>
+                                    <div class="platform_badge">
+                                        <img src="Assets/Images/google-icon.svg" alt="Google">
+                                    </div>
+                                </div>
+                                <div class="star_rating">
+                                    <div class="stars">★★★★★</div>
+                                    <span class="verified">✓</span>
+                                </div>
+                                <p class="review_text">The ceremonial grade quality is outstanding. Perfect for my daily meditation routine. Highly recommend!</p>
+                            </div>
+
+                            <!-- Review Card 4 -->
+                            <div class="review_card">
+                                <div class="reviewer_info">
+                                    <div class="reviewer_avatar">
+                                        <span class="avatar_initial">S</span>
+                                    </div>
+                                    <div class="reviewer_details">
+                                        <h4 class="reviewer_name">Sarah Mitchell</h4>
+                                        <span class="review_time">6 months ago</span>
+                                    </div>
+                                    <div class="platform_badge">
+                                        <img src="Assets/Images/google-icon.svg" alt="Google">
+                                    </div>
+                                </div>
+                                <div class="star_rating">
+                                    <div class="stars">★★★★★</div>
+                                    <span class="verified">✓</span>
+                                </div>
+                                <p class="review_text">Amazing quality and fast shipping! The matcha has such a rich flavor and creamy texture. Will definitely be ordering again.</p>
+                            </div>
+                            </div>
+                        </div>
+
+                        <!-- Navigation arrows -->
+                        <button class="review_nav prev" aria-label="Previous review">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <button class="review_nav next" aria-label="Next review">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="real_reactions">
+                <div class="reactions_container">
+                    <div class="reaction_text">
+                        <h2>Real Reactions, Real Love for Mamatcha!</h2>
+                    </div>
+                    
+                    <div class="video_testimonials_wrapper">
+                        <div class="video_grid_container">
+                            <div class="video_cards_grid">
+                                <!-- Video Card 1 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/597455ebc8d94c7da175005ba3f8fced.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.37.26_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/597455ebc8d94c7da175005ba3f8fced.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                        <div class="video_controls" style="display: none;">
+                                            <div class="video_controls_overlay">
+                                                <!-- Main Play/Pause Button -->
+                                                <button class="video_control_play_pause">
+                                                    <svg class="play_icon" width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                                        <path d="M8 5v14l11-7z" fill="white"/>
+                                                    </svg>
+                                                    <svg class="pause_icon" width="14" height="14" viewBox="0 0 24 24" fill="none" style="display: none;">
+                                                        <rect x="6" y="4" width="4" height="16" fill="white"/>
+                                                        <rect x="14" y="4" width="4" height="16" fill="white"/>
+                                                    </svg>
+                                                </button>
+                                                
+                                                <!-- Volume Control -->
+                                                <button class="video_volume_btn">
+                                                    <svg class="volume_on" width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                                        <polygon points="11,5 6,9 2,9 2,15 6,15 11,19 11,5" fill="white"/>
+                                                        <path d="M19.07,4.93C17.22,3.08 14.61,2 12,2V4C14.05,4 15.92,4.81 17.36,6.25C18.8,7.69 19.61,9.56 19.61,11.61C19.61,13.66 18.8,15.53 17.36,16.97C15.92,18.41 14.05,19.22 12,19.22V21.22C14.61,21.22 17.22,20.14 19.07,18.29C20.92,16.44 22,13.83 22,11.22S20.92,6 19.07,4.93Z" fill="white"/>
+                                                        <path d="M15.54,8.46C14.79,7.71 13.79,7.29 12.75,7.29V9.29C13.28,9.29 13.79,9.5 14.18,9.89C14.57,10.28 14.78,10.79 14.78,11.32C14.78,11.85 14.57,12.36 14.18,12.75C13.79,13.14 13.28,13.35 12.75,13.35V15.35C13.79,15.35 14.79,14.93 15.54,14.18C16.29,13.43 16.71,12.43 16.71,11.39S16.29,9.21 15.54,8.46Z" fill="white"/>
+                                                    </svg>
+                                                    <svg class="volume_off" width="14" height="14" viewBox="0 0 24 24" fill="none" style="display: none;">
+                                                        <polygon points="11,5 6,9 2,9 2,15 6,15 11,19 11,5" fill="white"/>
+                                                        <line x1="23" y1="9" x2="17" y2="15" stroke="white" stroke-width="2"/>
+                                                        <line x1="17" y1="9" x2="23" y2="15" stroke="white" stroke-width="2"/>
+                                                    </svg>
+                                                </button>
+                                                
+                                                <!-- Timeline -->
+                                                <div class="video_timeline_container">
+                                                    <div class="video_timeline">
+                                                        <div class="video_progress"></div>
+                                                        <div class="video_progress_thumb"></div>
+                                                    </div>
+                                                </div>
+                                                
+                                                <!-- Time Display -->
+                                                <div class="video_time_display">0:00 / 0:34</div>
+                                                
+                                                <!-- Fullscreen Button -->
+                                                <button class="video_fullscreen_btn">
+                                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="white"/>
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Video Card 2 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/52cd67d6719b4b0c95183706f41999f3.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.38.20_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Video Card 3 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/7d49f2f63e55487888ede28c1a32904c.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.39.08_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Video Card 4 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.39.50_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Video Card 5 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/64339c9f67084819bc5f2a1d51c16a2a.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.40.45_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Video Card 6 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/a7a25f95d1d346e6b9fd3518ad5556ae.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.41.32_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Video Card 7 -->
+                                <div class="video_card" data-video="https://cdn.shopify.com/videos/c/o/v/b0b279b1aeca4c868a21bd3f4329747c.mp4">
+                                    <div class="video_thumbnail">
+                                        <img src="Assets/Images/Screenshot_2025-06-16_at_4.42.30_PM.png" alt="Video testimonial" class="video_poster">
+                                        <video class="video_element" preload="none" muted playsinline crossorigin="anonymous">
+                                            <source src="https://cdn.shopify.com/videos/c/o/v/9275514026fd404e8551b6e8151fbd7f.mp4" type="video/mp4">
+                                            Your browser does not support the video tag.
+                                        </video>
+                                        <div class="play_button">
+                                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                                                <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                                                <path d="M25 20L40 30L25 40V20Z" fill="#000000"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Navigation arrows -->
+                        <button class="video_nav prev" aria-label="Previous video">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <button class="video_nav next" aria-label="Next video">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moving Text Section -->
+            <div class="moving_text_section">
+                <div class="moving_text_container">
+                    <div class="moving_text">
+                        <div class="moving_text_content">
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                        </div>
+                        <div class="moving_text_content">
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                            <span class="text_item">
+                                <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram" class="social_icon instagram_icon">
+                                <img src="./Assets/Images/TikTok.svg" alt="TikTok" class="social_icon tiktok_icon">
+                                @mamatchaclub
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="image_grid_section">
+                <div class="image_grid">
+                    <div class="image_grid_item"><img src="Assets/Images/Img 1.jpg" alt="Img 1"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 2.jpg" alt="Img 2"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 3.jpg" alt="Img 3"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 4.jpg" alt="Img 4"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 5.jpg" alt="Img 5"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 6.jpg" alt="Img 6"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 7.jpg" alt="Img 7"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 8.jpg" alt="Img 8"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 9.jpg" alt="Img 9"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 10.jpg" alt="Img 10"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 11.jpg" alt="Img 11"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 12.jpg" alt="Img 12"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 13.jpg" alt="Img 13"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 14.jpg" alt="Img 14"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 15.jpg" alt="Img 15"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 16.jpg" alt="Img 16"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 17.jpg" alt="Img 17"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 18.jpg" alt="Img 18"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 19.jpg" alt="Img 19"></div>
+                    <div class="image_grid_item"><img src="Assets/Images/Img 20.jpg" alt="Img 20"></div>
+                </div>
+            </div>
+            <div class="blogs">
+                <div class="blog_section_heading">
+                    <h2>From the blog</h2>
+                </div>
+                
+                <div class="blog_grid">
+                    <div class="blog_card">
+                        <a href="#" class="blog_link">
+                            <div class="blog_image">
+                                <img src="Assets/Images/Blog 1.png" alt="Caring for Your Matcha Whisk">
+                            </div>
+                            <div class="blog_title">
+                                <h3>Caring for Your Matcha Whisk</h3>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="blog_card">
+                        <a href="#" class="blog_link">
+                            <div class="blog_image">
+                                <img src="Assets/Images/Blog 2.png" alt="Elevate Your Day with MaMatcha">
+                            </div>
+                            <div class="blog_title">
+                                <h3>Elevate Your Day with MaMatcha: The Energy Powerhouse</h3>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="blog_card">
+                        <a href="#" class="blog_link">
+                            <div class="blog_image">
+                                <img src="Assets/Images/Blog 3.jpg" alt="Mamatcha for the Mind, Body, and Soul">
+                            </div>
+                            <div class="blog_title">
+                                <h3>Mamatcha for the Mind, Body, and Soul</h3>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="blog_card">
+                        <a href="#" class="blog_link">
+                            <div class="blog_image">
+                                <img src="Assets/Images/Blog 4.jpg" alt="Matcha 101: A Journey into Wellness and Tradition">
+                            </div>
+                            <div class="blog_title">
+                                <h3>Matcha 101: A Journey into Wellness and Tradition</h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="blog_cta">
+                    <a href="./Benefits Page/index.html"><button class="learn_more_btn">LEARN MORE</button></a>
+                </div>
+            </div>
+        
+        <!-- Video Background Section -->
+        <div class="video_hero_section">
+            <div class="video_background">
+                <video autoplay muted loop playsinline>
+                    <source src="https://cdn.shopify.com/videos/c/o/v/8e041ddd98f54994abb5e0597eace66b.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="video_hero_overlay">
+                <div class="video_hero_content">
+                    <h1 class="video_hero_title">Ma' matcha. Your matcha.</h1>
+                    <a href="./index.html"><button class="shop_btn">SHOP</button></a>
+                </div>
+            </div>
+        </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer_container">
+            <div class="footer_content">
+                <!-- Logo and Mascot -->
+                <div class="footer_brand">
+                    <div class="footer_mascot">
+                        <img src="Assets/Images/mascot.png" alt="Mamatcha Mascot">
+                    </div>
+                </div>
+
+                <!-- Mamatcha Links -->
+                <div class="footer_column">
+                    <h3>Mamatcha</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Corporate Gifting</a></li>
+                        <li><a href="#">Recipes</a></li>
+                        <li><a href="#">Learn</a></li>
+                        <li><a href="#">Benefits</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Become an Ambassador</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer_column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                    </ul>
+                </div>
+
+                <!-- Follow Us & Newsletter -->
+                <div class="footer_column">
+                    <h3>Follow Us</h3>
+                    <div class="social_icons">
+                        <a href="#" class="social_link">
+                            <img src="Assets/Images/instagram-icon-v2.svg" alt="Instagram">
+                        </a>
+                        <a href="#" class="social_link">
+                            <img src="Assets/Images/TikTok.svg" alt="TikTok">
+                        </a>
+                    </div>
+
+                    <h3>Join our mailing list</h3>
+                    <div class="newsletter_signup">
+                        <input type="email" placeholder="your@email.com" class="email_input">
+                        <button type="submit" class="send_btn">SEND</button>
+                    </div>
+
+                    <div class="office_info">
+                        <h4>Head Office:</h4>
+                        <p><strong>Canada</strong><br>
+                        401 Bay St Toronto, ON M5H 2Y4 Canada</p>
+                        
+                        <p><strong>United Arab Emirates</strong><br>
+                        Meydan Grandstand, 6th Floor P.O.Box 95195 Dubai, UAE</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="footer_bottom">
+                <div class="footer_bottom_content">
+                    <p>&copy; 2025 Mamatcha</p>
+                    <div class="currency_selector">
+                        <select name="footer_currency" id="footer_currency">
+                            <option value="ALL">ALBANIA (ALL L)</option>
+                            <option value="XCD">ANGUILLA (XCD $)</option>
+                            <option value="XCD">ANTIGUA & BARBUDA (XCD $)</option>
+                            <option value="CAD">ARGENTINA (CAD $)</option>
+                            <option value="AMD">ARMENIA (AMD ֏)</option>
+                            <option value="AWG">ARUBA (AWG ƒ)</option>
+                            <option value="AUD">AUSTRALIA (AUD $)</option>
+                            <option value="EUR">AUSTRIA (EUR €)</option>
+                            <option value="AZN">AZERBAIJAN (AZN ₼)</option>
+                            <option value="BSD">BAHAMAS (BSD $)</option>
+                            <option value="BHD">BAHRAIN (BHD BD)</option>
+                            <option value="BDT">BANGLADESH (BDT ৳)</option>
+                            <option value="BBD">BARBADOS (BBD $)</option>
+                            <option value="BYN">BELARUS (BYN Br)</option>
+                            <option value="EUR">BELGIUM (EUR €)</option>
+                            <option value="BZD">BELIZE (BZD $)</option>
+                            <option value="XOF">BENIN (XOF CFA)</option>
+                            <option value="BMD">BERMUDA (BMD $)</option>
+                            <option value="BTN">BHUTAN (BTN Nu.)</option>
+                            <option value="BOB">BOLIVIA (BOB Bs.)</option>
+                            <option value="BAM">BOSNIA & HERZEGOVINA (BAM КM)</option>
+                            <option value="BWP">BOTSWANA (BWP P)</option>
+                            <option value="BRL">BRAZIL (BRL R$)</option>
+                            <option value="BND">BRUNEI DARUSSALAM (BND $)</option>
+                            <option value="BGN">BULGARIA (BGN лв.)</option>
+                            <option value="XOF">BURKINA FASO (XOF CFA)</option>
+                            <option value="BIF">BURUNDI (BIF Fr)</option>
+                            <option value="KHR">CAMBODIA (KHR ៛)</option>
+                            <option value="XAF">CAMEROON (XAF FCFA)</option>
+                            <option value="CAD" selected>CANADA (CAD $)</option>
+                            <option value="CVE">CAPE VERDE (CVE $)</option>
+                            <option value="KYD">CAYMAN ISLANDS (KYD $)</option>
+                            <option value="XAF">CENTRAL AFRICAN REPUBLIC (XAF FCFA)</option>
+                            <option value="XAF">CHAD (XAF FCFA)</option>
+                            <option value="CLP">CHILE (CLP $)</option>
+                            <option value="CNY">CHINA (CNY ¥)</option>
+                            <option value="COP">COLOMBIA (COP $)</option>
+                            <option value="KMF">COMOROS (KMF Fr)</option>
+                            <option value="XAF">CONGO (XAF FCFA)</option>
+                            <option value="CDF">CONGO, DEMOCRATIC REPUBLIC (CDF Fr)</option>
+                            <option value="NZD">COOK ISLANDS (NZD $)</option>
+                            <option value="CRC">COSTA RICA (CRC ₡)</option>
+                            <option value="XOF">CÔTE D'IVOIRE (XOF CFA)</option>
+                            <option value="HRK">CROATIA (HRK kn)</option>
+                            <option value="CUC">CUBA (CUC $)</option>
+                            <option value="ANG">CURAÇAO (ANG ƒ)</option>
+                            <option value="EUR">CYPRUS (EUR €)</option>
+                            <option value="CZK">CZECHIA (CZK Kč)</option>
+                            <option value="DKK">DENMARK (DKK kr.)</option>
+                            <option value="DJF">DJIBOUTI (DJF Fr)</option>
+                            <option value="XCD">DOMINICA (XCD $)</option>
+                            <option value="DOP">DOMINICAN REPUBLIC (DOP $)</option>
+                            <option value="USD">ECUADOR (USD $)</option>
+                            <option value="EGP">EGYPT (EGP £)</option>
+                            <option value="USD">EL SALVADOR (USD $)</option>
+                            <option value="XAF">EQUATORIAL GUINEA (XAF FCFA)</option>
+                            <option value="ERN">ERITREA (ERN Nfk)</option>
+                            <option value="EUR">ESTONIA (EUR €)</option>
+                            <option value="SZL">ESWATINI (SZL L)</option>
+                            <option value="ETB">ETHIOPIA (ETB Br)</option>
+                            <option value="FKP">FALKLAND ISLANDS (FKP £)</option>
+                            <option value="DKK">FAROE ISLANDS (DKK kr.)</option>
+                            <option value="FJD">FIJI (FJD $)</option>
+                            <option value="EUR">FINLAND (EUR €)</option>
+                            <option value="EUR">FRANCE (EUR €)</option>
+                            <option value="EUR">FRENCH GUIANA (EUR €)</option>
+                            <option value="XPF">FRENCH POLYNESIA (XPF ₣)</option>
+                            <option value="XAF">GABON (XAF FCFA)</option>
+                            <option value="GMD">GAMBIA (GMD D)</option>
+                            <option value="GEL">GEORGIA (GEL ₾)</option>
+                            <option value="EUR">GERMANY (EUR €)</option>
+                            <option value="GHS">GHANA (GHS ₵)</option>
+                            <option value="GIP">GIBRALTAR (GIP £)</option>
+                            <option value="EUR">GREECE (EUR €)</option>
+                            <option value="DKK">GREENLAND (DKK kr.)</option>
+                            <option value="XCD">GRENADA (XCD $)</option>
+                            <option value="EUR">GUADELOUPE (EUR €)</option>
+                            <option value="USD">GUAM (USD $)</option>
+                            <option value="GTQ">GUATEMALA (GTQ Q)</option>
+                            <option value="GBP">GUERNSEY (GBP £)</option>
+                            <option value="GNF">GUINEA (GNF Fr)</option>
+                            <option value="XOF">GUINEA-BISSAU (XOF CFA)</option>
+                            <option value="GYD">GUYANA (GYD $)</option>
+                            <option value="HTG">HAITI (HTG G)</option>
+                            <option value="HNL">HONDURAS (HNL L)</option>
+                            <option value="HKD">HONG KONG SAR (HKD $)</option>
+                            <option value="HUF">HUNGARY (HUF Ft)</option>
+                            <option value="ISK">ICELAND (ISK kr)</option>
+                            <option value="INR">INDIA (INR ₹)</option>
+                            <option value="IDR">INDONESIA (IDR Rp)</option>
+                            <option value="IRR">IRAN (IRR ﷼)</option>
+                            <option value="IQD">IRAQ (IQD ع.د)</option>
+                            <option value="EUR">IRELAND (EUR €)</option>
+                            <option value="GBP">ISLE OF MAN (GBP £)</option>
+                            <option value="ILS">ISRAEL (ILS ₪)</option>
+                            <option value="EUR">ITALY (EUR €)</option>
+                            <option value="JMD">JAMAICA (JMD $)</option>
+                            <option value="JPY">JAPAN (JPY ¥)</option>
+                            <option value="GBP">JERSEY (GBP £)</option>
+                            <option value="JOD">JORDAN (JOD د.ا)</option>
+                            <option value="KZT">KAZAKHSTAN (KZT ₸)</option>
+                            <option value="KES">KENYA (KES Sh)</option>
+                            <option value="AUD">KIRIBATI (AUD $)</option>
+                            <option value="USD">UNITED STATES (USD $)</option>
+                            <option value="AED">UNITED ARAB EMIRATES (AED د.إ)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+
+    </div>
+    </div>
+    </div>
+</body>
+</html>
