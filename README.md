@@ -2,7 +2,7 @@
 
 A beautiful and modern website for Mamatcha - Premium Tea Experience
 
-**Last Updated:** September 1, 2026
+**Last Updated:** July 7 ,2026
 
 ## 🌟 Features
 
