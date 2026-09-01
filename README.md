@@ -43,9 +43,6 @@ Mamatcha/
    ```bash
    python -m http.server 8000
    ```
-
-4. Visit `http://localhost:8000` to view the website
-
 ## 🌐 Live Demo
 
 Visit the live website: [https://DaimAdnan5.github.io/mamatcha](https://DaimAdnan5.github.io/mamatcha)
@@ -79,17 +76,4 @@ Visit the live website: [https://DaimAdnan5.github.io/mamatcha](https://DaimAdna
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 📞 Contact
-
-- Website: [Mamatcha Official](https://mamatcha.com)
-- Instagram: [@mamatcha](https://www.instagram.com/mamatcha)
-- TikTok: [@mamatchaclub](https://www.tiktok.com/@mamatchaclub)
-
----
-
 *Crafted with ❤️ for tea lovers worldwide*
